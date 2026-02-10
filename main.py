@@ -274,7 +274,7 @@ else:
                     token = gerar_token_novo()
                     # ATENÇÃO: Aqui usamos o URL do App real quando fizer deploy
                     # Por enquanto, usa o local ou um placeholder
-                    base_url = "https://seu-app.streamlit.app"  # VAMOS MUDAR ISSO NO FINAL
+                    base_url = "https://comite11-frequencia.streamlit.app/"  # VAMOS MUDAR ISSO NO FINAL
                     link = f"{base_url}/?acesso={token}"
 
                     qr = segno.make(link)
@@ -286,4 +286,5 @@ else:
                         f"<p style='text-align: center; color: white; font-weight: bold; margin-top: 10px;'>{link}</p>",
                         unsafe_allow_html=True)
                 except Exception as e:
+
                     st.error(f"Erro ao gerar: {e}")
