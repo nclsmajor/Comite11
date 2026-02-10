@@ -1,0 +1,5 @@
+streamlit
+pandas
+segno
+gspread
+oauth2client
